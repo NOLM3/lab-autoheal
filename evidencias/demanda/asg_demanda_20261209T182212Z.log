@@ -1,0 +1,2368 @@
+=== 2026-12-09T18:22:12Z
+{
+    "deseada": 2,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	INSUFFICIENT_DATA	2026-12-09T15:21:26.488000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	INSUFFICIENT_DATA	2026-12-09T15:21:26.549000-03:00
+ACTIVIDAD 96268970-2271-e9a7-86a7-63a7fbb2cdac	2026-12-09T18:19:57.946000+00:00	2026-12-09T18:22:02+00:00	Successful	Launching a new EC2 instance: i-01f9c76428205719a	At 2026-12-09T18:19:50Z a user request created an AutoScalingGroup changing the desired capacity from 0 to 2.  At 2026-12-09T18:19:56Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 0 to 2.
+ACTIVIDAD c1a68970-2271-6909-f611-b43bc1c9b943	2026-12-09T18:19:57.914000+00:00	2026-12-09T18:22:02+00:00	Successful	Launching a new EC2 instance: i-062694817510a9496	At 2026-12-09T18:19:50Z a user request created an AutoScalingGroup changing the desired capacity from 0 to 2.  At 2026-12-09T18:19:56Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 0 to 2.
+=== 2026-12-09T18:22:38Z
+{
+    "deseada": 2,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	INSUFFICIENT_DATA	2026-12-09T15:21:26.488000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	INSUFFICIENT_DATA	2026-12-09T15:21:26.549000-03:00
+=== 2026-12-09T18:23:04Z
+{
+    "deseada": 2,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	INSUFFICIENT_DATA	2026-12-09T15:21:26.488000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	INSUFFICIENT_DATA	2026-12-09T15:21:26.549000-03:00
+=== 2026-12-09T18:23:30Z
+{
+    "deseada": 2,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:23:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	INSUFFICIENT_DATA	2026-12-09T15:21:26.549000-03:00
+=== 2026-12-09T18:23:56Z
+{
+    "deseada": 2,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:23:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	INSUFFICIENT_DATA	2026-12-09T15:21:26.549000-03:00
+=== 2026-12-09T18:24:22Z
+{
+    "deseada": 2,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:23:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	INSUFFICIENT_DATA	2026-12-09T15:21:26.549000-03:00
+=== 2026-12-09T18:24:47Z
+{
+    "deseada": 2,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:23:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	INSUFFICIENT_DATA	2026-12-09T15:21:26.549000-03:00
+=== 2026-12-09T18:25:18Z
+{
+    "deseada": 2,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:23:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	INSUFFICIENT_DATA	2026-12-09T15:21:26.549000-03:00
+=== 2026-12-09T18:25:44Z
+{
+    "deseada": 2,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:23:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	INSUFFICIENT_DATA	2026-12-09T15:21:26.549000-03:00
+=== 2026-12-09T18:26:10Z
+{
+    "deseada": 2,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:23:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	INSUFFICIENT_DATA	2026-12-09T15:21:26.549000-03:00
+=== 2026-12-09T18:26:35Z
+{
+    "deseada": 2,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:23:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	INSUFFICIENT_DATA	2026-12-09T15:21:26.549000-03:00
+=== 2026-12-09T18:27:01Z
+{
+    "deseada": 2,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:23:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:27:26Z
+{
+    "deseada": 2,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:23:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:27:52Z
+{
+    "deseada": 2,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:23:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:28:18Z
+{
+    "deseada": 2,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	ALARM	2026-12-09T15:28:19.347000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:28:43Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	initial	Elb.RegistrationInProgress
+i-0ce8aa616ba1412a4	initial	Elb.RegistrationInProgress
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	ALARM	2026-12-09T15:28:19.347000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+ACTIVIDAD e0568970-41c7-178a-6b52-ac2f53bf2da5	2026-12-09T18:28:31.301000+00:00	None	WaitingForInstanceWarmup	Launching a new EC2 instance: i-0396ce5482addd4aa	At 2026-12-09T18:28:19Z a monitor alarm TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c in state ALARM triggered policy lab-autoheal-cpu-target changing the desired capacity from 2 to 4.  At 2026-12-09T18:28:29Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 2 to 4.
+ACTIVIDAD 3f468970-41c5-5144-c183-c3e798221b35	2026-12-09T18:28:31.188000+00:00	None	WaitingForInstanceWarmup	Launching a new EC2 instance: i-0ce8aa616ba1412a4	At 2026-12-09T18:28:19Z a monitor alarm TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c in state ALARM triggered policy lab-autoheal-cpu-target changing the desired capacity from 2 to 4.  At 2026-12-09T18:28:29Z an instance was started in response to a difference between desired and actual capacity, increasing the capacity from 2 to 4.
+=== 2026-12-09T18:29:09Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	unhealthy	Target.FailedHealthChecks
+i-0ce8aa616ba1412a4	unhealthy	Target.FailedHealthChecks
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	ALARM	2026-12-09T15:28:19.347000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:29:36Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	unhealthy	Target.FailedHealthChecks
+i-0ce8aa616ba1412a4	unhealthy	Target.FailedHealthChecks
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	ALARM	2026-12-09T15:28:19.347000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:30:01Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	ALARM	2026-12-09T15:28:19.347000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:30:27Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	ALARM	2026-12-09T15:28:19.347000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:30:57Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	ALARM	2026-12-09T15:28:19.347000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:31:23Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	ALARM	2026-12-09T15:28:19.347000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:31:49Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	ALARM	2026-12-09T15:28:19.347000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:32:14Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	ALARM	2026-12-09T15:28:19.347000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:32:40Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	ALARM	2026-12-09T15:28:19.347000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:33:06Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	ALARM	2026-12-09T15:28:19.347000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:33:32Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	ALARM	2026-12-09T15:28:19.347000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:33:59Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	ALARM	2026-12-09T15:28:19.347000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:34:26Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:34:52Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:35:19Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:35:46Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:36:13Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:36:39Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:37:07Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:37:33Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:38:00Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:38:27Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:38:53Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:39:20Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:39:47Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:40:14Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:40:40Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:41:07Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:41:35Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:42:02Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:42:28Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:42:55Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:43:23Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:43:50Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:44:17Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:45:06Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:45:37Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:46:03Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:46:29Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:46:55Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:47:20Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:47:46Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:48:12Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:48:37Z
+{
+    "deseada": 4,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	OK	2026-12-09T15:26:40.427000-03:00
+=== 2026-12-09T18:49:03Z
+{
+    "deseada": 3,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "Terminating",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0396ce5482addd4aa	draining	Target.DeregistrationInProgress
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	ALARM	2026-12-09T15:48:50.409000-03:00
+ACTIVIDAD a4562ee4-ab8e-4c5f-8529-c34ecf0abe65	2026-12-09T18:49:00.893000+00:00	None	WaitingForELBConnectionDraining	Terminating EC2 instance: i-0396ce5482addd4aa - Waiting For ELB Connection Draining.	At 2026-12-09T18:48:50Z a monitor alarm TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac in state ALARM triggered policy lab-autoheal-cpu-target changing the desired capacity from 4 to 3.  At 2026-12-09T18:49:00Z an instance was taken out of service in response to a difference between desired and actual capacity, shrinking the capacity from 4 to 3.  At 2026-12-09T18:49:00Z instance i-0396ce5482addd4aa was selected for termination.
+=== 2026-12-09T18:49:29Z
+{
+    "deseada": 3,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "Terminating",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-062694817510a9496	healthy	None
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	ALARM	2026-12-09T15:48:50.409000-03:00
+=== 2026-12-09T18:49:54Z
+{
+    "deseada": 3,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "Terminating",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-0ce8aa616ba1412a4	healthy	None
+i-062694817510a9496	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	ALARM	2026-12-09T15:48:50.409000-03:00
+=== 2026-12-09T18:50:20Z
+{
+    "deseada": 2,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "Terminating",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-0ce8aa616ba1412a4	healthy	None
+i-062694817510a9496	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	ALARM	2026-12-09T15:48:50.409000-03:00
+=== 2026-12-09T18:50:45Z
+{
+    "deseada": 2,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0396ce5482addd4aa",
+            "us-east-1b",
+            "Terminating",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "Terminating",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-0ce8aa616ba1412a4	healthy	None
+i-062694817510a9496	draining	Target.DeregistrationInProgress
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	ALARM	2026-12-09T15:48:50.409000-03:00
+ACTIVIDAD 956dcd8a-5e3e-4c61-a5af-1eddaf32a079	2026-12-09T18:50:25.735000+00:00	None	WaitingForELBConnectionDraining	Terminating EC2 instance: i-062694817510a9496 - Waiting For ELB Connection Draining.	At 2026-12-09T18:50:17Z a monitor alarm TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac in state ALARM triggered policy lab-autoheal-cpu-target changing the desired capacity from 3 to 2.  At 2026-12-09T18:50:25Z an instance was taken out of service in response to a difference between desired and actual capacity, shrinking the capacity from 3 to 2.  At 2026-12-09T18:50:25Z instance i-062694817510a9496 was selected for termination.
+=== 2026-12-09T18:51:11Z
+{
+    "deseada": 2,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "Terminating",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	ALARM	2026-12-09T15:48:50.409000-03:00
+=== 2026-12-09T18:51:37Z
+{
+    "deseada": 2,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-062694817510a9496",
+            "us-east-1a",
+            "Terminating",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	ALARM	2026-12-09T15:48:50.409000-03:00
+=== 2026-12-09T18:52:03Z
+{
+    "deseada": 2,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None
+TargetTracking-lab-autoheal-asg-AlarmHigh-4dc37a7b-cf2f-476e-8f95-c27b43e2390c	OK	2026-12-09T15:34:19.348000-03:00
+TargetTracking-lab-autoheal-asg-AlarmLow-7e567f1e-b535-4c05-b016-9e4d33cdfeac	ALARM	2026-12-09T15:48:50.409000-03:00
+=== 2026-12-09T18:52:29Z
+{
+    "deseada": 2,
+    "min": 2,
+    "max": 4,
+    "instancias": [
+        [
+            "i-01f9c76428205719a",
+            "us-east-1b",
+            "InService",
+            "Healthy"
+        ],
+        [
+            "i-0ce8aa616ba1412a4",
+            "us-east-1a",
+            "InService",
+            "Healthy"
+        ]
+    ]
+}
+i-0ce8aa616ba1412a4	healthy	None
+i-01f9c76428205719a	healthy	None

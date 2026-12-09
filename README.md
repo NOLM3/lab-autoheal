@@ -7,6 +7,8 @@ Prueba de automatización en AWS Academy Learner Lab con Terraform y GitHub Acti
 - autoescalamiento por CPU (target tracking);
 - autorremediación: el ASG reemplaza instancias que fallan el health check del ALB.
 
+**Resultados de la ejecución real (2026-12-09):** ver [RESULTADOS.md](RESULTADOS.md). Escalado 2 → 4 → 2 por CPU y autorremediación en 3 min 11 s, con evidencias en [`evidencias/`](evidencias/).
+
 ## Arquitectura
 
 ```mermaid

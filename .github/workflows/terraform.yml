@@ -3,8 +3,16 @@ name: Terraform lab-autoheal
 on:
   pull_request:
     branches: [main]
+    paths-ignore:
+      - "**.md"
+      - "docs/**"
+      - "evidencias/**"
   push:
     branches: [main]
+    paths-ignore:
+      - "**.md"
+      - "docs/**"
+      - "evidencias/**"
   workflow_dispatch:
     inputs:
       accion:
