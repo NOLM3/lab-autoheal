@@ -72,7 +72,7 @@ variable "instance_profile_name" {
 variable "habilitar_asg" {
   description = "Etapa de despliegue: false crea red/ALB/TG; true crea además el ASG."
   type        = bool
-  default     = false
+  default     = true
 }
 
 variable "min_capacity" {
