@@ -1,0 +1,188 @@
+name: Terraform lab-autoheal
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      accion:
+        description: "plan | apply | destroy"
+        type: choice
+        options: [plan, apply, destroy]
+        default: plan
+      confirmar:
+        description: "Escriba APLICAR (apply) o DESTRUIR (destroy) para autorizar"
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: terraform-state-lab-autoheal
+  cancel-in-progress: false
+
+env:
+  TF_VERSION: "1.17.1"
+  TFLINT_VERSION: "v0.64.0"
+  CHECKOV_VERSION: "3.3.30"
+  AWS_REGION: us-east-1
+  TF_IN_AUTOMATION: "true"
+  TF_INPUT: "false"
+  TF_VAR_allowed_cidr: ${{ vars.ALLOWED_CIDR }}
+  TF_VAR_build_ref: ${{ github.sha }}
+
+jobs:
+  controles:
+    name: Controles (fmt, validate, test, tflint, checkov)
+    runs-on: ubuntu-latest
+    if: github.event_name != 'workflow_dispatch' || inputs.accion != 'destroy'
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: ${{ env.TF_VERSION }}
+          terraform_wrapper: false
+
+      - name: Formato
+        run: terraform fmt -check -recursive
+
+      - name: Init sin backend
+        run: terraform init -backend=false
+
+      - name: Validate
+        run: terraform validate
+
+      - name: Pruebas IaC (terraform test con mock_provider)
+        run: terraform test
+
+      - uses: terraform-linters/setup-tflint@v4
+        with:
+          tflint_version: ${{ env.TFLINT_VERSION }}
+
+      - name: TFLint
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          tflint --init
+          tflint --recursive --format compact
+
+      - name: Checkov (análisis de seguridad)
+        run: |
+          pip install --quiet "checkov==${CHECKOV_VERSION}"
+          checkov -d . --framework terraform --quiet --compact
+
+  plan:
+    name: Plan
+    runs-on: ubuntu-latest
+    needs: controles
+    env:
+      AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+      AWS_SESSION_TOKEN: ${{ secrets.AWS_SESSION_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: ${{ env.TF_VERSION }}
+          terraform_wrapper: false
+
+      - name: Identidad AWS (sesión del Learner Lab vigente)
+        run: aws sts get-caller-identity --query Arn --output text | sed -E 's/[0-9]{12}/************/'
+
+      - name: Init con backend S3
+        run: terraform init -backend-config="bucket=${{ vars.TF_STATE_BUCKET }}"
+
+      - name: Plan
+        run: terraform plan -lock-timeout=120s -out=tfplan
+
+      - name: Resumen del plan
+        run: |
+          {
+            echo '### Plan Terraform'
+            echo '```'
+            terraform show -no-color tfplan | grep -E '^\s+# |^Plan:|^No changes' || true
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tfplan
+          path: tfplan
+          retention-days: 1
+
+  apply:
+    name: Apply (autorizado)
+    runs-on: ubuntu-latest
+    needs: plan
+    if: github.event_name == 'workflow_dispatch' && inputs.accion == 'apply' && inputs.confirmar == 'APLICAR'
+    environment: aprobacion
+    env:
+      AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+      AWS_SESSION_TOKEN: ${{ secrets.AWS_SESSION_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: ${{ env.TF_VERSION }}
+          terraform_wrapper: false
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: tfplan
+
+      - name: Init con backend S3
+        run: terraform init -backend-config="bucket=${{ vars.TF_STATE_BUCKET }}"
+
+      - name: Apply del plan revisado
+        run: terraform apply -lock-timeout=120s tfplan
+
+      - name: Outputs
+        run: terraform output -no-color | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Verificación posterior (ASG y salud de destinos)
+        run: |
+          TG=$(terraform output -raw target_group_arn)
+          ASG=$(terraform output -json asg_name)
+          if [ "$ASG" != "null" ]; then
+            aws autoscaling describe-auto-scaling-groups --auto-scaling-group-names "$(echo "$ASG" | tr -d '"')" \
+              --query 'AutoScalingGroups[0].{min:MinSize,max:MaxSize,deseada:DesiredCapacity,instancias:Instances[].[InstanceId,LifecycleState,HealthStatus]}' --output json
+          fi
+          aws elbv2 describe-target-health --target-group-arn "$TG" \
+            --query 'TargetHealthDescriptions[].[Target.Id,TargetHealth.State]' --output text
+
+  destroy:
+    name: Destroy (autorizado)
+    runs-on: ubuntu-latest
+    if: github.event_name == 'workflow_dispatch' && inputs.accion == 'destroy' && inputs.confirmar == 'DESTRUIR'
+    environment: aprobacion
+    env:
+      AWS_ACCESS_KEY_ID: ${{ secrets.AWS_ACCESS_KEY_ID }}
+      AWS_SECRET_ACCESS_KEY: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+      AWS_SESSION_TOKEN: ${{ secrets.AWS_SESSION_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: ${{ env.TF_VERSION }}
+          terraform_wrapper: false
+
+      - name: Init con backend S3
+        run: terraform init -backend-config="bucket=${{ vars.TF_STATE_BUCKET }}"
+
+      - name: Plan de destrucción
+        run: terraform plan -destroy -lock-timeout=120s -out=destroy.tfplan
+
+      - name: Destroy
+        run: terraform apply -lock-timeout=120s destroy.tfplan
+
+      - name: Estado vacío
+        run: |
+          echo "Recursos restantes en el state: $(terraform state list | wc -l)" | tee -a "$GITHUB_STEP_SUMMARY"

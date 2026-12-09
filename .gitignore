@@ -1,0 +1,32 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+crash.log
+*.tfvars
+*.tfvars.json
+backend.hcl
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Registros de ensayos (se revisan antes de publicarlos)
+logs/
+
+# Credenciales y secretos
+.env
+*.pem
+credentials
+.aws/
+
+# Configuración local de Claude Code (barra de estado/cronómetro)
+.claude/
+
+# Material ajeno al proyecto
+*.docx
+
+# Python
+__pycache__/
