@@ -1,0 +1,21 @@
+2026-12-09T18:22:10Z demanda: inicio base (2 instancias healthy, observadores activos)
+2026-12-09T18:24:50Z demanda: POST /api/load 480s 2 workers -> {"instance_id": "i-01f9c76428205719a", "load": {"load_id": "load-20261209T182450Z-i-01f9c76428205719a", "started_utc": "2026-12-09T18:24:50.202Z", "seconds": 480, "workers": 2, "ends_utc": "2026-12-09T18:32:50.194649+00:00", "stopped_utc": null, "stop_reason": null}} 202 
+2026-12-09T18:28:19Z demanda: AlarmHigh ALARM -> politica cambia deseada 2->4
+2026-12-09T18:28:29Z demanda: lanzadas i-0396ce5482addd4aa, i-0ce8aa616ba1412a4
+2026-12-09T18:29:52Z demanda: instancias nuevas responden 200 por el ALB
+2026-12-09T18:32:50Z demanda: fin de carga por temporizador (480 s)
+2026-12-09T18:34:32Z demanda: AlarmHigh OK, CPU grupo 5.3% (18:33), capacidad 4/4; esperando AlarmLow
+2026-12-09T18:45:23Z incidente: IP publica del operador cambio x.x.x.231 -> x.x.x.190; observador HTTP con timeouts desde 18:33:31Z (SG del ALB bloquea); corte de red ~18:44Z. Infra sin cambios. Accion: actualizar ALLOWED_CIDR y apply.
+2026-12-09T18:47:44Z incidente resuelto: apply run 48377680699 cambia solo la regla SG del ALB (0 add, 1 change, 0 destroy); HTTP 200 de nuevo desde ~18:47Z
+2026-12-09T18:48:50Z demanda: AlarmLow ALARM -> deseada 4->3 (termina i-0396ce5482addd4aa)
+2026-12-09T18:50:17Z demanda: AlarmLow -> deseada 3->2 (min); 18:51:58Z 2/2 healthy: i-01f9c76428205719a (1b), i-0ce8aa616ba1412a4 (1a)
+2026-12-09T18:52:31Z demanda: CIERRE. Escalado 2->4->2 automatico, sin ajustes manuales.
+2026-12-09T18:53:03Z falla: inicio base (2 healthy, inventario 2/6, gracia cumplida)
+2026-12-09T18:54:20Z falla: POST /api/fault objetivo i-0ce8aa616ba1412a4 -> {"fault": {"injected_utc": "2026-12-09T18:54:20.402Z", "instance_id": "i-0ce8aa616ba1412a4"}, "note": "/health y /api/check devolver\u00e1n 503"} 200 
+2026-12-09T18:54:22Z falla: primeras 503 de i-0ce8aa616ba1412a4 (5 respuestas 503 hasta 18:54:39Z)
+2026-12-09T18:54:47Z falla: TG marca i-0ce8aa616ba1412a4 unhealthy (deteccion)
+2026-12-09T18:56:10Z falla: ASG 'ELB system health check failure' -> termina i-0ce8aa616ba1412a4 y lanza i-0250f9f4ff4664556
+2026-12-09T18:57:31Z falla: i-0250f9f4ff4664556 responde 200 /api/check v1.0.0; 18:57:38Z 2/2 healthy
+2026-12-09T18:57:54Z falla: CIERRE. Recuperacion 3m11s (<6m plan). Sin intervencion manual.
+2026-12-09T19:00:19Z verificacion final: plan run 48380193749 'No changes'; /api/check 200 en i-01f9c76428205719a e i-0250f9f4ff4664556 (v1.0.0, build 73c15d1)
+2026-12-09T19:05:00Z limpieza: destroy run 48380649933 (22 destruidos, state vacio), inventario 0 en ambas regiones, bucket de estado y secretos GitHub borrados
