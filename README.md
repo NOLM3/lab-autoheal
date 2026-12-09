@@ -35,6 +35,14 @@ flowchart LR
 - **Sin TLS:** el ALB solo acepta la IP del operador.
 - **Límite de 6 EC2 por cuenta:** máximo 4 + reserva 2.
 
+## Pipeline y gate de aprobación
+
+- **Automático:** PR y push a `main` ejecutan los controles y el plan.
+  - Controles: `fmt`, `validate`, `terraform test`, TFLint y Checkov.
+  - Plan: se publica en el resumen de la ejecución.
+- **Manual:** `apply` y `destroy` corren solo con `workflow_dispatch`, escribiendo `APLICAR` o `DESTRUIR`. Nunca se aplican por un push.
+- **Sin revisor:** GitHub Free no permite revisores obligatorios en repos privados. El environment `aprobacion` existe sin revisor y sirve como historial de despliegues.
+
 ## Uso
 
 ```bash

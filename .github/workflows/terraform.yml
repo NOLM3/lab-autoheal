@@ -20,6 +20,11 @@ on:
 permissions:
   contents: read
 
+# shell: bash => bash -eo pipefail: un error dentro de una tubería falla el paso.
+defaults:
+  run:
+    shell: bash
+
 concurrency:
   group: terraform-state-lab-autoheal
   cancel-in-progress: false
