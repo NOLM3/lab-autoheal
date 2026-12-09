@@ -154,9 +154,10 @@ jobs:
       - name: Verificación posterior (ASG y salud de destinos)
         run: |
           TG=$(terraform output -raw target_group_arn)
-          ASG=$(terraform output -json asg_name)
-          if [ "$ASG" != "null" ]; then
-            aws autoscaling describe-auto-scaling-groups --auto-scaling-group-names "$(echo "$ASG" | tr -d '"')" \
+          # Un output null no se guarda en el state: si falta, no hay ASG (etapa 1).
+          ASG=$(terraform output -raw asg_name 2>/dev/null || true)
+          if [ -n "$ASG" ]; then
+            aws autoscaling describe-auto-scaling-groups --auto-scaling-group-names "$ASG" \
               --query 'AutoScalingGroups[0].{min:MinSize,max:MaxSize,deseada:DesiredCapacity,instancias:Instances[].[InstanceId,LifecycleState,HealthStatus]}' --output json
           fi
           aws elbv2 describe-target-health --target-group-arn "$TG" \

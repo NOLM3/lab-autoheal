@@ -44,6 +44,10 @@ variables {
 run "etapa1_red_y_alb_sin_asg" {
   command = apply
 
+  variables {
+    habilitar_asg = false
+  }
+
   assert {
     condition     = output.asg_name == null
     error_message = "En la etapa 1 (habilitar_asg = false) no debe existir ASG."
